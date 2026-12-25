@@ -1,0 +1,12 @@
+.gradle/
+.idea/
+local.properties
+/build/
+*/build/
+.externalNativeBuild/
+.cxx/
+*.iml
+
+# Project exclude paths
+/app/
+/gradle/
